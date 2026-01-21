@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../Downloads/davidbr4gg.github.io-master"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../eCommerce"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Dev"
+	}
+}
